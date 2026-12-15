@@ -6,6 +6,10 @@ on:
     - cron: 0 0 * * 1
   workflow_dispatch:
 
+permissions:
+  contents: read
+  security-events: write
+
 jobs:
   orchestrate:
     uses: blinklabs-io/shared-actions/.github/workflows/reuseable-govulncheck.yml@d90d0eef9c2d00ecac430e1b184ac2993ac768fb
